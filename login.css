@@ -38,6 +38,7 @@
 .button {
     display:flex;
     border: none;
+    text-decoration: none;
     margin-top: 20px;
     background-color: white; 
     color: black;

@@ -2,30 +2,44 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" 
-    content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body class="main-container">
     <header class="header-container">
-        
+
         <div class="logo">
             <img src="smooth-logo.png" alt="logo" class="logo-image">
-
         </div>
+
         <h1>Smooth Operation</h1>
-        <nav class ="head-container">
-            
+
+        <nav class="head-container">
             <ul class="nav-links">
-                <li>Home</li>
-                <li>About</li>
-                <li>Contact</li>
+                <li><a href="Home">Home</a></li>
+                <li><a href="About">About</a></li>
+                <li><a href="Contact">Contact</a></li>
             </ul>
         </nav>
     </header>
-           
-        
-    </div>
+
+    <main class="body-container">
+        <section class="welcome-section">   
+            <video class="wel-vid" autoplay muted loop playsinline>
+                <source src="Assets/WhatsApp Video 2025-12-03 at 12.29.46_c3ec3734.mp4" type="video/mp4">
+            </video>
+          <p class="welcome-text">Welcome to Smooth Operation</p>
+        </section>
+    <section>
+        <h2 class="section-title">Dashboard</h2>
+        <p class="section-content">This is your dashboard where you can manage your activities and track your progress.</p>
+    </section>
+    
+    <button class="but" onclick="clk()">Click me</button>
+    <script src="index.js"></script>
+    </main>
+     
 </body>
-</head>
+</html>
